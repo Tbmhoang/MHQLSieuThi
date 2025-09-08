@@ -1,0 +1,13 @@
+C:\Users\admin-pc\Desktop\MinhHoang\QuanLySieuThiWinmart\QuanLySieuThiWinmart\bin\Debug\QuanLySieuThiWinmart.exe.config
+C:\Users\admin-pc\Desktop\MinhHoang\QuanLySieuThiWinmart\QuanLySieuThiWinmart\bin\Debug\QuanLySieuThiWinmart.exe
+C:\Users\admin-pc\Desktop\MinhHoang\QuanLySieuThiWinmart\QuanLySieuThiWinmart\bin\Debug\QuanLySieuThiWinmart.pdb
+C:\Users\admin-pc\Desktop\MinhHoang\QuanLySieuThiWinmart\QuanLySieuThiWinmart\bin\Debug\QuanLySieuThiWinmart.xml
+C:\Users\admin-pc\Desktop\MinhHoang\QuanLySieuThiWinmart\QuanLySieuThiWinmart\obj\Debug\QuanLySieuThiWinmart.vbprojResolveAssemblyReference.cache
+C:\Users\admin-pc\Desktop\MinhHoang\QuanLySieuThiWinmart\QuanLySieuThiWinmart\obj\Debug\QuanLySieuThiWinmart.LoginForm.resources
+C:\Users\admin-pc\Desktop\MinhHoang\QuanLySieuThiWinmart\QuanLySieuThiWinmart\obj\Debug\QuanLySieuThiWinmart.MainForm.resources
+C:\Users\admin-pc\Desktop\MinhHoang\QuanLySieuThiWinmart\QuanLySieuThiWinmart\obj\Debug\QuanLySieuThiWinmart.Resources.resources
+C:\Users\admin-pc\Desktop\MinhHoang\QuanLySieuThiWinmart\QuanLySieuThiWinmart\obj\Debug\QuanLySieuThiWinmart.RegisterForm.resources
+C:\Users\admin-pc\Desktop\MinhHoang\QuanLySieuThiWinmart\QuanLySieuThiWinmart\obj\Debug\QuanLySieuThiWinmart.vbproj.GenerateResource.Cache
+C:\Users\admin-pc\Desktop\MinhHoang\QuanLySieuThiWinmart\QuanLySieuThiWinmart\obj\Debug\QuanLySieuThiWinmart.exe
+C:\Users\admin-pc\Desktop\MinhHoang\QuanLySieuThiWinmart\QuanLySieuThiWinmart\obj\Debug\QuanLySieuThiWinmart.xml
+C:\Users\admin-pc\Desktop\MinhHoang\QuanLySieuThiWinmart\QuanLySieuThiWinmart\obj\Debug\QuanLySieuThiWinmart.pdb
